@@ -1,0 +1,15 @@
+export const flexStyle = {
+  row: { flexDirection: 'row' },
+  col: { flexDirection: 'column' },
+  center: { justifyContent: 'center', alignItems: 'center' },
+  between: { justifyContent: 'space-between' },
+  around: { justifyContent: 'space-around' },
+  even: { justifyContent: 'space-evenly' },
+  start: { justifyContent: 'flex-start' },
+  end: { justifyContent: 'flex-end' },
+  stretch: { alignItems: 'stretch' },
+  f1: { flex: 1 },
+  f2: { flex: 2 },
+  wrap: { flexWrap: 'wrap' },
+  noWrap: { flexWrap: 'nowrap' },
+};

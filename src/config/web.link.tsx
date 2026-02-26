@@ -1,0 +1,1 @@
+const WebLinkEvent = "https://iregista-web.coryas.pro/event/";
